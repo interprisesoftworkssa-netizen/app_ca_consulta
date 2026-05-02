@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+tgg_export_caepi.txt
+tgg_export_caepi.zip
+CAs_com_erros.txt
+.env
